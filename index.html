@@ -1,98 +1,308 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <title>Document</title>
 
 </head>
+
 <body>
-    
-<nav class="navbar navbar-expand-lg bg-body-tertiary d-flex justify-content-between">
-  <div class="container-fluid">
-    <a class="navbar-brand" me-auto href="#"> <i class="fa-brands fa-instagram"></i> Instagram</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
-      <!-- <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Link</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-        </li>
-      </ul> -->
-    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@mdo">Create new post</button>
 
-    <!-- Example split danger button -->
-<div class="btn-group">
-  <button type="button" class="btn btn-secondary"><i class="fa-solid fa-gear"></i></button>
-  <button type="button" class="btn btn-secondary dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
-    <span class="visually-hidden">Toggle Dropdown</span>
-  </button>
-  <ul class="dropdown-menu">
-    <li><a class="dropdown-item" href="#">Profile</a></li>
-    <li><a class="dropdown-item" href="#">Acesibility</a></li>
-    <li><a class="dropdown-item" href="#">Private and Data</a></li>
-    <li><hr class="dropdown-divider"></li>
-    <li><a class="dropdown-item text-danger "  href="#">Log out</a></li>
-  </ul>
-</div>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary ">
+    <div class="container-fluid">
+      <a class="navbar-brand" me-auto href="#"> <i class="fa-brands fa-instagram"></i> Instagram</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
+        aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- En el div que contiene los dos botones indicamos que vaya hacia el final  -->
+      <div class="collapse navbar-collapse justify-content-end " id="navbarTogglerDemo02">
 
+        <!-- Creamos un bloque div para contener el modal y el dropdown y hacerle un gap -->
+        <div class="d-flex aling-items-center gap-3">
+          <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#exampleModal"
+            data-bs-whatever="@mdo ">Create new post</button>
 
+          <!-- botones dentro del modal -->
+          <div class="btn-group me-5">
+            <button type="button" class="btn btn-secondary "><i class="fa-solid fa-gear"></i></button>
+            <button type="button" class="btn btn-secondary dropdown-toggle dropdown-toggle-split"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="visually-hidden">Toggle Dropdown</span>
+            </button>
+            <!-- A la lista creada le añadimos dropdown menu lg end para que salga a la izquierda en vez de centrado -->
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li><a class="dropdown-item" href="#">Profile</a></li>
+              <li><a class="dropdown-item" href="#">Acesibility</a></li>
+              <li><a class="dropdown-item" href="#">Private and Data</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item text-danger " href="#">Log out</a></li>
+            </ul>
+          </div>
+        </div>
 
-
-
-
-
-      
-</div>
-<div   class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true" d-flex>
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h1 class="modal-title fs-5" id="exampleModalLabel">Create new post</h1>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
-      <div class="modal-body">
-        <form>
-          <!-- <div class="mb-3">
+      <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true"
+        d-flex>
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">Create new post</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <form>
+                <!-- <div class="mb-3">
             <label for="recipient-name" class="col-form-label"></label>
             <input type="text" class="form-control" id="recipient-name">
           </div> -->
-          <div class="mb-3">
-            <label for="message-text" class="col-form-label">Caption:</label>
-            
-            <textarea class="form-control" id="message-text" type="text" placeholder="add the caption of your post here">  </textarea>
+                <!--  -->
+                <div class="mb-3">
+                  <label for="message-text" class="col-form-label">Caption:</label>
+
+                  <textarea class="form-control" id="message-text" type="text"
+                    placeholder="add the caption of your post here"></textarea>
+                  <button type="button" class="btn btn-light"> <i class="fa-solid fa-camera"></i></button>
+                  <button type="button" class="btn btn-light"> <i class="fa-solid fa-location-dot"></i></button>
+                </div>
+              </form>
+            </div>
+
+
+
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+              <button type="button" class="btn btn-success">Publish</button>
+            </div>
           </div>
-        </form>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-        <button type="button" class="btn btn-primary">Send message</button>
+        </div>
       </div>
     </div>
-  </div>
-</div>
-      
-      
-      
-      
-      
-      <!-- <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form> -->
     </div>
+  </nav>
+  <!-- nav Tab -->
+  <ul class="nav nav-tabs justify-content-center mt-5" id="myTab" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home-tab-pane" type="button"
+        role="tab" aria-controls="home-tab-pane" aria-selected="true"><i class="fa-solid fa-border-all"></i></button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button"
+        role="tab" aria-controls="profile-tab-pane" aria-selected="false"><i
+          class="fa-solid fa-grip-vertical"></i></button>
+    </li>
+
+  </ul>
+  <div class="tab-content" id="myTabContent">
+    <!--------------------------   NAV en fila de 3--------------------------->
+    <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab" tabindex="0">
+      <div class="container-fluid ">
+        <div class="row g-2 mt-2">
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <img src="https://picsum.photos/id/237/400/" class="imagin-fluid w-100 h-100" alt="">
+
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <img src="https://picsum.photos/id/235/400/" class="imagin-fluid w-100" alt="">
+
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <img src="https://picsum.photos/id/238/400/" class="imagin-fluid w-100" alt="">
+
+          </div>
+        </div>
+      </div>
+      <div class="container-fluid ">
+        <div class="row g-2 mt-auto ">
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <img src="https://picsum.photos/id/23/400/" class="imagin-fluid w-100" alt="">
+
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <img src="https://picsum.photos/id/200/400/" class="imagin-fluid w-100" alt="">
+
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <img src="https://picsum.photos/id/29/400/" class="imagin-fluid w-100" alt="">
+
+          </div>
+        </div>
+      </div>
+      <div class="container-fluid ">
+        <div class="row g-2 mt-auto mb-3">
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <img src="https://picsum.photos/id/12/400/" class="imagin-fluid w-100" alt="">
+
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <img src="https://picsum.photos/id/50/400/" class="imagin-fluid w-100" alt="">
+
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <img src="https://picsum.photos/id/60/400/" class="imagin-fluid w-100" alt="">
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NAV de CARD-------------------------------------------------------------------------- -->
+
+
+
+
+
+
+
+
+    <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">
+      <!-- CARD1 -->
+      <div class="container">
+        <div class="row justify-content-center mt-2">
+          <div class="col-sm-12 col-md-6 col-lg-5">
+        <div class="card">
+          <div class="card-header d-flex align-items-center justify-content-between">
+            <h2>My crazy dog</h2>
+            <span>08/26</span>
+          </div>
+          <div class="card-body">
+            <img src="https://picsum.photos/id/237/400/" class="imagin-fluid w-100 h-100" alt="">
+            
+          </div>
+          <div class="card-footer">
+            <div class="emoticonos mb-1 d-flex justify-content-between align-items-center">
+              <div class="emojis d-flex align-items-center  g-1">
+                     <i class="fa-regular fa-heart"></i>
+                       <i class="fa-regular fa-comment"></i>
+                        <i class="fa-regular fa-paper-plane"></i>
+              </div>
+              <div class="guardado">
+                 <i class="fa-regular fa-bookmark"></i> 
+              </div>
+            </div>
+            <div class="comentarios">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda cum eligendi omnis pariatur, officia repellendus, dolores magnam sint recusandae laudantium eos ipsa qui nostrum expedita nulla ducimus neque minus porro.</p>
+            </div>
+          </div>
+        </div>
+       </div>
+
+
+
+      </div>
+<!-- CARD2 -->
+ 
+ 
+        <div class="row justify-content-center mt-2">
+          <div class="col-sm-12 col-md-6 col-lg-5">
+        <div class="card">
+          <div class="card-header d-flex align-items-center justify-content-between">
+            <h2>The port</h2>
+            <span>08/26</span>
+          </div>
+          <div class="card-body">
+            <img src="https://picsum.photos/id/47/400/" class="imagin-fluid w-100 " alt="">
+            
+          </div>
+          <div class="card-footer">
+            <div class="emoticonos mb-1 d-flex justify-content-between align-items-center">
+              <div class="emojis d-flex align-items-center  g-1">
+                     <i class="fa-regular fa-heart"></i>
+                       <i class="fa-regular fa-comment"></i>
+                        <i class="fa-regular fa-paper-plane"></i>
+              </div>
+              <div class="guardado">
+                 <i class="fa-regular fa-bookmark"></i> 
+              </div>
+            </div>
+            <div class="comentarios">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda cum eligendi omnis pariatur, officia repellendus, dolores magnam sint recusandae laudantium eos ipsa qui nostrum expedita nulla ducimus neque minus porro.</p>
+            </div>
+          </div>
+        </div>
+       </div>
+
+
+
+      </div>
+<!-- CARD3 -->
+
+        <div class="row justify-content-center mt-2 mb-3">
+          <div class="col-sm-12 col-md-6 col-lg-5">
+        <div class="card">
+          <div class="card-header d-flex align-items-center justify-content-between">
+            <h2>The Hole </h2>
+            <span>08/26</span>
+          </div>
+          <div class="card-body">
+            <img src="https://picsum.photos/id/137/400/" class="imagin-fluid w-100 " alt="">
+            
+          </div>
+          <div class="card-footer">
+            <div class="emoticonos mb-1 d-flex justify-content-between align-items-center">
+              <div class="emojis d-flex align-items-center  g-1">
+                     <i class="fa-regular fa-heart"></i>
+                       <i class="fa-regular fa-comment"></i>
+                        <i class="fa-regular fa-paper-plane"></i>
+              </div>
+              <div class="guardado">
+                 <i class="fa-regular fa-bookmark"></i> 
+              </div>
+            </div>
+            <div class="comentarios">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda cum eligendi omnis pariatur, officia repellendus, dolores magnam sint recusandae laudantium eos ipsa qui nostrum expedita nulla ducimus neque minus porro.</p>
+            </div>
+          </div>
+        </div>
+       </div>
+
+
+
+      </div>
+
+ </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   </div>
-</nav>
 
 
 
@@ -140,6 +350,22 @@
 
 
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
 </body>
+
 </html>
